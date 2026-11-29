@@ -1,7 +1,7 @@
 {
   "name": "us-air-fares",
   "title": "US domestic air fares: BTS average itinerary and market fares (1993-2026) and the CPI airline fares index (1963-2026)",
-  "description": "What Americans pay to fly domestically, from three US federal series kept apart because they measure different things: (1) the Bureau of Transportation Statistics (BTS) average domestic itinerary fare (the whole ticket, round trip or one way), national average by quarter from 1993 Q1 to 2026 Q2 and by full year 1993-2025, in current dollars and in BTS's inflation-adjusted dollars; (2) the BTS average domestic market fare (per one-way origin-destination market) by quarter, with passengers, revenue, passenger-miles and yield (revenue per passenger-mile); (3) the Bureau of Labor Statistics (BLS) CPI-U airline fares index and all-items index, monthly to October 2026. Frozen snapshot of 29 November 2026.",
+  "description": "US domestic ticket fares and a broader consumer airfare index, from three US federal series kept apart because they measure different things: (1) the Bureau of Transportation Statistics (BTS) average domestic itinerary fare (the whole ticket, round trip or one way), national average by quarter from 1993 Q1 to 2026 Q2 and by full year 1993-2025, in current dollars and in BTS's inflation-adjusted dollars; (2) the BTS average domestic market fare (per one-way origin-destination market) by quarter, with passengers, revenue, passenger-miles and yield (revenue per passenger-mile); (3) the Bureau of Labor Statistics (BLS) CPI-U airline fares index and all-items index, monthly to October 2026. Frozen snapshot of 29 November 2026.",
   "version": "2026.11.29",
   "status": "structured",
   "keywords": [
@@ -82,12 +82,12 @@
           {
             "name": "average_fare_constant_usd",
             "type": "number",
-            "description": "The same fare in BTS's inflation-adjusted dollars, as published ('Inflation Adjusted Average Fare'). The dollars are those named in constant_dollars_of."
+            "description": "The same fare in BTS's inflation-adjusted dollars, as published ('Inflation Adjusted Average Fare'). The dollars are those named in constant_dollars_of. The 2025 Q4 and 2025 annual values are preserved as published but cannot be reproduced using the available CPI-U months; October 2025 CPI is missing."
           },
           {
             "name": "constant_dollars_of",
             "type": "string",
-            "description": "Whose dollars average_fare_constant_usd is in, as labelled by BTS: 2026-Q2 for quarters ('Base Quarter: Q2-2026'), 2026 for full years ('Base Year: 2026'). BTS restates these values each quarter."
+            "description": "Whose dollars average_fare_constant_usd is in, as labelled by BTS: 2026-Q2 for quarters ('Base Quarter: Q2-2026'), 2026 for full years ('Base Year: 2026'). BTS restates these values each quarter. Numerical reproduction matches the Q2 2026 CPI-U average for quarterly values and the January-June 2026 average for annual values; these are different bases, inferred rather than explicitly documented by BTS."
           }
         ],
         "primaryKey": [
@@ -103,7 +103,7 @@
       "mediatype": "text/csv",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "BTS 'AFF - Average Air Fare by Quarter' (data.bts.gov h77j-murt): fares per directional origin-destination market (a round trip is two markets), from the DB1B Market 10% ticket sample, 1993 Q1 to 2026 Q2. Column names renamed for clarity; values unchanged except yield and miles rounded.",
+      "description": "BTS 'AFF - Average Air Fare by Quarter' (data.bts.gov h77j-murt): fares per directional origin-destination market (a round trip is two markets), from BTS's published O&D market series, spanning the July 2025 survey redesign, 1993 Q1 to 2026 Q2. Column names renamed for clarity; values unchanged except yield and miles rounded.",
       "schema": {
         "fields": [
           {
@@ -128,7 +128,7 @@
           {
             "name": "average_fare_pce_air_deflated_usd",
             "type": "number",
-            "description": "Average market fare deflated as BTS publishes it (average_market_fare_constant): BTS multiplies current dollars by the BEA PCE price index named in its notes (NIPA table 2.4.4, line DAITRG, air transportation), in the dollars of deflated_dollars_of. Because the deflator is an air-fare price index rather than general inflation, this is NOT a fare adjusted for overall inflation."
+            "description": "Average market fare deflated as BTS publishes it (average_market_fare_constant): BTS attributes this adjustment to the BEA PCE air-transportation price index (NIPA table 2.4.4-Q, DAITRG); values are reproduced as published, in the dollars of deflated_dollars_of. Because the deflator is an air-fare price index rather than general inflation, this is NOT a fare adjusted for overall inflation."
           },
           {
             "name": "deflated_dollars_of",
@@ -138,7 +138,7 @@
           {
             "name": "passengers",
             "type": "integer",
-            "description": "Market passengers in the sample (DB1B is a 10% sample of tickets; BTS does not scale this up)."
+            "description": "Market passengers in the published sample, not a whole-industry total. The survey changed from 10% to 40% sampling in July 2025; the archived market notes retain the older 10% description. Counts are not directly comparable across this break."
           },
           {
             "name": "revenue_usd",
@@ -179,7 +179,7 @@
       "mediatype": "text/csv",
       "format": "csv",
       "encoding": "utf-8",
-      "description": "BLS consumer price indexes for all urban consumers, U.S. city average, not seasonally adjusted, 1982-84=100. Monthly from January 1969; before that BLS published the airline fares index only for some months (December 1963, then semiannually and quarterly), and only those months are listed.",
+      "description": "BLS consumer price indexes for all urban consumers, U.S. city average, not seasonally adjusted, 1982-84=100. Monthly from January 1969; before that BLS published the airline fares index only for some months (December 1963, then semiannually and quarterly), and only those months are listed. The airline-fares CPI covers domestic and international non-business trips departing from sampled U.S. cities; its coverage differs from the BTS domestic fare series.",
       "schema": {
         "fields": [
           {
