@@ -1,0 +1,217 @@
+{
+  "name": "us-air-fares",
+  "title": "US domestic air fares: BTS average itinerary and market fares (1993-2026) and the CPI airline fares index (1963-2026)",
+  "description": "What Americans pay to fly domestically, from three US federal series kept apart because they measure different things: (1) the Bureau of Transportation Statistics (BTS) average domestic itinerary fare (the whole ticket, round trip or one way), national average by quarter from 1993 Q1 to 2026 Q2 and by full year 1993-2025, in current dollars and in BTS's inflation-adjusted dollars; (2) the BTS average domestic market fare (per one-way origin-destination market) by quarter, with passengers, revenue, passenger-miles and yield (revenue per passenger-mile); (3) the Bureau of Labor Statistics (BLS) CPI-U airline fares index and all-items index, monthly to October 2026. Frozen snapshot of 29 November 2026.",
+  "version": "2026.11.29",
+  "status": "structured",
+  "keywords": [
+    "air fares",
+    "airfare",
+    "airlines",
+    "aviation",
+    "prices",
+    "inflation",
+    "CPI",
+    "United States",
+    "transport"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: works of the US federal government (BTS and BLS). data.bts.gov states \"Public Domain U.S. Government\" for the BTS fare data; BLS: \"everything that we publish ... is in the public domain\".",
+      "path": "https://www.usa.gov/government-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US DOT Bureau of Transportation Statistics - Average Domestic Airline Itinerary Fares (Airline Origin and Destination Survey, DB1B Ticket)",
+      "path": "https://www.transtats.bts.gov/AverageFare/"
+    },
+    {
+      "title": "US DOT Bureau of Transportation Statistics - AFF Average Air Fare by Quarter (DB1B Market), data.bts.gov dataset h77j-murt",
+      "path": "https://data.bts.gov/Aviation/AFF-Average-Air-Fare-by-Quarter/h77j-murt"
+    },
+    {
+      "title": "US Bureau of Labor Statistics - CPI-U, airline fares, U.S. city average, NSA (CUUR0000SETG01)",
+      "path": "https://data.bls.gov/timeseries/CUUR0000SETG01"
+    },
+    {
+      "title": "US Bureau of Labor Statistics - CPI-U, all items, U.S. city average, NSA (CUUR0000SA0)",
+      "path": "https://data.bls.gov/timeseries/CUUR0000SA0"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-11-29"
+  },
+  "resources": [
+    {
+      "name": "itinerary-fares",
+      "path": "data/itinerary-fares.csv",
+      "title": "BTS average domestic itinerary fare, national, by quarter and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "description": "National average fare paid per domestic itinerary (a round-trip ticket, or a one-way ticket with no return bought), as published by BTS on its Average Domestic Airline Itinerary Fares page. Quarters 1993 Q1 to 2026 Q2; full years 1993-2025.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "Q1-Q4 for a calendar quarter, or annual for the full year (BTS 'Year-to-Date' view, kept only for complete years).",
+            "constraints": {
+              "enum": [
+                "Q1",
+                "Q2",
+                "Q3",
+                "Q4",
+                "annual"
+              ]
+            }
+          },
+          {
+            "name": "average_fare_usd",
+            "type": "number",
+            "description": "Average itinerary fare in current US dollars (dollars of the time), including taxes and fees collected at purchase; excludes baggage and other optional fees paid later."
+          },
+          {
+            "name": "average_fare_constant_usd",
+            "type": "number",
+            "description": "The same fare in BTS's inflation-adjusted dollars, as published ('Inflation Adjusted Average Fare'). The dollars are those named in constant_dollars_of."
+          },
+          {
+            "name": "constant_dollars_of",
+            "type": "string",
+            "description": "Whose dollars average_fare_constant_usd is in, as labelled by BTS: 2026-Q2 for quarters ('Base Quarter: Q2-2026'), 2026 for full years ('Base Year: 2026'). BTS restates these values each quarter."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "period"
+        ]
+      }
+    },
+    {
+      "name": "market-fares",
+      "path": "data/market-fares.csv",
+      "title": "BTS average domestic market fare, passengers, revenue and yield, by quarter",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "description": "BTS 'AFF - Average Air Fare by Quarter' (data.bts.gov h77j-murt): fares per directional origin-destination market (a round trip is two markets), from the DB1B Market 10% ticket sample, 1993 Q1 to 2026 Q2. Column names renamed for clarity; values unchanged except yield and miles rounded.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "quarter",
+            "type": "integer",
+            "description": "Calendar quarter, 1-4.",
+            "constraints": {
+              "minimum": 1,
+              "maximum": 4
+            }
+          },
+          {
+            "name": "average_fare_usd",
+            "type": "number",
+            "description": "Average market fare, current US dollars (BTS column average_market_fare_real, which despite its name is current dollars: revenue_usd / passengers, rounded to whole dollars)."
+          },
+          {
+            "name": "average_fare_pce_air_deflated_usd",
+            "type": "number",
+            "description": "Average market fare deflated as BTS publishes it (average_market_fare_constant): BTS multiplies current dollars by the BEA PCE price index named in its notes (NIPA table 2.4.4, line DAITRG, air transportation), in the dollars of deflated_dollars_of. Because the deflator is an air-fare price index rather than general inflation, this is NOT a fare adjusted for overall inflation."
+          },
+          {
+            "name": "deflated_dollars_of",
+            "type": "string",
+            "description": "Quarter whose prices the deflated columns are in (the latest quarter, where current and deflated values are equal)."
+          },
+          {
+            "name": "passengers",
+            "type": "integer",
+            "description": "Market passengers in the sample (DB1B is a 10% sample of tickets; BTS does not scale this up)."
+          },
+          {
+            "name": "revenue_usd",
+            "type": "integer",
+            "description": "Market revenue in the sample, current US dollars."
+          },
+          {
+            "name": "revenue_pce_air_deflated_usd",
+            "type": "integer",
+            "description": "Market revenue deflated as for average_fare_pce_air_deflated_usd."
+          },
+          {
+            "name": "passenger_miles",
+            "type": "integer",
+            "description": "Market passenger-miles flown in the sample."
+          },
+          {
+            "name": "yield_usd_per_passenger_mile",
+            "type": "number",
+            "description": "Average yield: revenue_usd / passenger_miles, current US dollars per passenger-mile (rounded to 4 decimals)."
+          },
+          {
+            "name": "average_miles_flown",
+            "type": "number",
+            "description": "Average market miles flown: passenger_miles / passengers (rounded to 1 decimal)."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "quarter"
+        ]
+      }
+    },
+    {
+      "name": "cpi-airline-fares",
+      "path": "data/cpi-airline-fares.csv",
+      "title": "BLS CPI-U airline fares and all items, monthly",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "description": "BLS consumer price indexes for all urban consumers, U.S. city average, not seasonally adjusted, 1982-84=100. Monthly from January 1969; before that BLS published the airline fares index only for some months (December 1963, then semiannually and quarterly), and only those months are listed.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "First day of the month the index refers to."
+          },
+          {
+            "name": "cpi_airline_fares",
+            "type": "number",
+            "description": "CPI-U airline fares index (CUUR0000SETG01), 1982-84=100. Empty for October 2025 (not published)."
+          },
+          {
+            "name": "cpi_all_items",
+            "type": "number",
+            "description": "CPI-U all items index (CUUR0000SA0), 1982-84=100. Empty for October 2025."
+          },
+          {
+            "name": "airline_fares_relative_to_all_items",
+            "type": "number",
+            "description": "100 x cpi_airline_fares / cpi_all_items, rounded to 2 decimals: airline fares relative to overall consumer prices (both 1982-84=100). Calculated for this dataset."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "BLS footnote where a value is missing."
+          }
+        ],
+        "primaryKey": [
+          "date"
+        ]
+      }
+    }
+  ]
+}

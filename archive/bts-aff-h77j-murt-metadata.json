@@ -1,0 +1,958 @@
+{
+  "id" : "h77j-murt",
+  "name" : "AFF - Average Air Fare by Quarter",
+  "assetType" : "dataset",
+  "attribution" : "U.S. DOT/Bureau of Transportation Statistics",
+  "attributionLink" : "https://transtats.bts.gov/Fields.asp?gnoyr_VQ=FHK",
+  "averageRating" : 0,
+  "category" : "Aviation",
+  "createdAt" : 1729185207,
+  "description" : "Average domestic air fare by quarter.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 6000,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 40912089,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1729185363,
+  "publicationGroup" : 19669298,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1793120319,
+  "rowsUpdatedBy" : "y96g-mvgi",
+  "tableId" : 19669298,
+  "totalTimesRated" : 0,
+  "viewCount" : 8113,
+  "viewLastModified" : 1793120318,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1734020837,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6652354,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1734010597,
+    "targetAudience" : "public",
+    "workflowId" : 2520,
+    "reviewer" : {
+      "id" : "y96g-mvgi",
+      "displayName" : "Robinson, Ramond (OST)"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1734020837,
+      "failureCount" : 0,
+      "startedAt" : 1734020837,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "f8pz-h9c6",
+      "displayName" : "Nicolas Hinze"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 600630400,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "year",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212457,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1999",
+        "count" : "4"
+      }, {
+        "item" : "2012",
+        "count" : "4"
+      }, {
+        "item" : "2011",
+        "count" : "4"
+      }, {
+        "item" : "2016",
+        "count" : "4"
+      }, {
+        "item" : "2003",
+        "count" : "4"
+      }, {
+        "item" : "2010",
+        "count" : "4"
+      }, {
+        "item" : "1993",
+        "count" : "4"
+      }, {
+        "item" : "2015",
+        "count" : "4"
+      }, {
+        "item" : "2007",
+        "count" : "4"
+      }, {
+        "item" : "2001",
+        "count" : "4"
+      }, {
+        "item" : "2005",
+        "count" : "4"
+      }, {
+        "item" : "2023",
+        "count" : "4"
+      }, {
+        "item" : "2013",
+        "count" : "4"
+      }, {
+        "item" : "2017",
+        "count" : "4"
+      }, {
+        "item" : "2008",
+        "count" : "4"
+      }, {
+        "item" : "2006",
+        "count" : "4"
+      }, {
+        "item" : "2004",
+        "count" : "4"
+      }, {
+        "item" : "1996",
+        "count" : "4"
+      }, {
+        "item" : "2000",
+        "count" : "4"
+      }, {
+        "item" : "2021",
+        "count" : "4"
+      } ],
+      "smallest" : "1993",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630401,
+    "name" : "Quarter",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "quarter",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212458,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "4",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "34"
+      }, {
+        "item" : "2",
+        "count" : "34"
+      }, {
+        "item" : "4",
+        "count" : "33"
+      }, {
+        "item" : "3",
+        "count" : "33"
+      } ],
+      "smallest" : "1",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630402,
+    "name" : "Average Market Fare (Current $)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "average_market_fare_real",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212459,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "280",
+      "null" : "0",
+      "top" : [ {
+        "item" : "175",
+        "count" : "5"
+      }, {
+        "item" : "214",
+        "count" : "4"
+      }, {
+        "item" : "233",
+        "count" : "4"
+      }, {
+        "item" : "170",
+        "count" : "4"
+      }, {
+        "item" : "180",
+        "count" : "4"
+      }, {
+        "item" : "220",
+        "count" : "3"
+      }, {
+        "item" : "193",
+        "count" : "3"
+      }, {
+        "item" : "219",
+        "count" : "3"
+      }, {
+        "item" : "199",
+        "count" : "3"
+      }, {
+        "item" : "160",
+        "count" : "3"
+      }, {
+        "item" : "168",
+        "count" : "3"
+      }, {
+        "item" : "176",
+        "count" : "3"
+      }, {
+        "item" : "188",
+        "count" : "3"
+      }, {
+        "item" : "227",
+        "count" : "3"
+      }, {
+        "item" : "163",
+        "count" : "3"
+      }, {
+        "item" : "187",
+        "count" : "3"
+      }, {
+        "item" : "177",
+        "count" : "3"
+      }, {
+        "item" : "215",
+        "count" : "3"
+      }, {
+        "item" : "165",
+        "count" : "3"
+      }, {
+        "item" : "172",
+        "count" : "3"
+      } ],
+      "smallest" : "155",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630403,
+    "name" : "Market Passengers",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "market_passengers",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212460,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "56932229",
+      "null" : "0",
+      "top" : [ {
+        "item" : "6942231",
+        "count" : "1"
+      }, {
+        "item" : "13711517",
+        "count" : "1"
+      }, {
+        "item" : "12341271",
+        "count" : "1"
+      }, {
+        "item" : "7855846",
+        "count" : "1"
+      }, {
+        "item" : "8593931",
+        "count" : "1"
+      }, {
+        "item" : "9039381",
+        "count" : "1"
+      }, {
+        "item" : "9794609",
+        "count" : "1"
+      }, {
+        "item" : "12020721",
+        "count" : "1"
+      }, {
+        "item" : "11201210",
+        "count" : "1"
+      }, {
+        "item" : "9164635",
+        "count" : "1"
+      }, {
+        "item" : "14533007",
+        "count" : "1"
+      }, {
+        "item" : "11330080",
+        "count" : "1"
+      }, {
+        "item" : "9871789",
+        "count" : "1"
+      }, {
+        "item" : "12508590",
+        "count" : "1"
+      }, {
+        "item" : "9590066",
+        "count" : "1"
+      }, {
+        "item" : "10405255",
+        "count" : "1"
+      }, {
+        "item" : "10364928",
+        "count" : "1"
+      }, {
+        "item" : "10250449",
+        "count" : "1"
+      }, {
+        "item" : "9514685",
+        "count" : "1"
+      }, {
+        "item" : "9148934",
+        "count" : "1"
+      } ],
+      "smallest" : "1708357",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630404,
+    "name" : "Market Revenue (Current $)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "market_revenue_real",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212461,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "15959304778",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2539276617",
+        "count" : "1"
+      }, {
+        "item" : "2177609684",
+        "count" : "1"
+      }, {
+        "item" : "1268508252",
+        "count" : "1"
+      }, {
+        "item" : "1217829042",
+        "count" : "1"
+      }, {
+        "item" : "1835930051",
+        "count" : "1"
+      }, {
+        "item" : "2883543395",
+        "count" : "1"
+      }, {
+        "item" : "1613226599",
+        "count" : "1"
+      }, {
+        "item" : "2655626211",
+        "count" : "1"
+      }, {
+        "item" : "298952596",
+        "count" : "1"
+      }, {
+        "item" : "2933120964",
+        "count" : "1"
+      }, {
+        "item" : "1577470604",
+        "count" : "1"
+      }, {
+        "item" : "1353305061",
+        "count" : "1"
+      }, {
+        "item" : "1883142776",
+        "count" : "1"
+      }, {
+        "item" : "1310843838",
+        "count" : "1"
+      }, {
+        "item" : "1177905801",
+        "count" : "1"
+      }, {
+        "item" : "3392336333",
+        "count" : "1"
+      }, {
+        "item" : "2188179277",
+        "count" : "1"
+      }, {
+        "item" : "1843491435",
+        "count" : "1"
+      }, {
+        "item" : "15959304778",
+        "count" : "1"
+      }, {
+        "item" : "1745027824",
+        "count" : "1"
+      } ],
+      "smallest" : "298952596",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630405,
+    "name" : "Market Passenger Miles Flown (sm)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "market_passenger_miles_flown",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212462,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "68861161547",
+      "null" : "0",
+      "top" : [ {
+        "item" : "11284017115",
+        "count" : "1"
+      }, {
+        "item" : "10342194505",
+        "count" : "1"
+      }, {
+        "item" : "10763711153",
+        "count" : "1"
+      }, {
+        "item" : "12071181297",
+        "count" : "1"
+      }, {
+        "item" : "7184342974",
+        "count" : "1"
+      }, {
+        "item" : "12840023146",
+        "count" : "1"
+      }, {
+        "item" : "9903973974",
+        "count" : "1"
+      }, {
+        "item" : "11676053720",
+        "count" : "1"
+      }, {
+        "item" : "11771330912",
+        "count" : "1"
+      }, {
+        "item" : "12580494410",
+        "count" : "1"
+      }, {
+        "item" : "8679249900",
+        "count" : "1"
+      }, {
+        "item" : "9026137384",
+        "count" : "1"
+      }, {
+        "item" : "11285758041",
+        "count" : "1"
+      }, {
+        "item" : "10308232779",
+        "count" : "1"
+      }, {
+        "item" : "14537806954",
+        "count" : "1"
+      }, {
+        "item" : "7552451183",
+        "count" : "1"
+      }, {
+        "item" : "15661740193",
+        "count" : "1"
+      }, {
+        "item" : "12482579011",
+        "count" : "1"
+      }, {
+        "item" : "9025320051",
+        "count" : "1"
+      }, {
+        "item" : "12580059869",
+        "count" : "1"
+      } ],
+      "smallest" : "2084989440",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630406,
+    "name" : "Average Market Fare (Constant $)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "average_market_fare_constant",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212463,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "369",
+      "null" : "0",
+      "top" : [ {
+        "item" : "318",
+        "count" : "6"
+      }, {
+        "item" : "331",
+        "count" : "5"
+      }, {
+        "item" : "319",
+        "count" : "5"
+      }, {
+        "item" : "326",
+        "count" : "5"
+      }, {
+        "item" : "325",
+        "count" : "5"
+      }, {
+        "item" : "321",
+        "count" : "5"
+      }, {
+        "item" : "337",
+        "count" : "4"
+      }, {
+        "item" : "328",
+        "count" : "4"
+      }, {
+        "item" : "314",
+        "count" : "4"
+      }, {
+        "item" : "333",
+        "count" : "4"
+      }, {
+        "item" : "322",
+        "count" : "3"
+      }, {
+        "item" : "323",
+        "count" : "3"
+      }, {
+        "item" : "282",
+        "count" : "3"
+      }, {
+        "item" : "316",
+        "count" : "3"
+      }, {
+        "item" : "304",
+        "count" : "3"
+      }, {
+        "item" : "332",
+        "count" : "3"
+      }, {
+        "item" : "320",
+        "count" : "3"
+      }, {
+        "item" : "360",
+        "count" : "3"
+      }, {
+        "item" : "275",
+        "count" : "2"
+      }, {
+        "item" : "344",
+        "count" : "2"
+      } ],
+      "smallest" : "263",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630407,
+    "name" : "Market Revenue (Constant $)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "market_revenue_constant",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212464,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "15959304778",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3208636095",
+        "count" : "1"
+      }, {
+        "item" : "3027805812",
+        "count" : "1"
+      }, {
+        "item" : "3787216392",
+        "count" : "1"
+      }, {
+        "item" : "3582923055",
+        "count" : "1"
+      }, {
+        "item" : "3246156746",
+        "count" : "1"
+      }, {
+        "item" : "3741521461",
+        "count" : "1"
+      }, {
+        "item" : "3543437082",
+        "count" : "1"
+      }, {
+        "item" : "1407038482",
+        "count" : "1"
+      }, {
+        "item" : "15959304778",
+        "count" : "1"
+      }, {
+        "item" : "3466770670",
+        "count" : "1"
+      }, {
+        "item" : "4098721275",
+        "count" : "1"
+      }, {
+        "item" : "3592221079",
+        "count" : "1"
+      }, {
+        "item" : "3859553117",
+        "count" : "1"
+      }, {
+        "item" : "3482534406",
+        "count" : "1"
+      }, {
+        "item" : "2582040940",
+        "count" : "1"
+      }, {
+        "item" : "3355993262",
+        "count" : "1"
+      }, {
+        "item" : "2438698744",
+        "count" : "1"
+      }, {
+        "item" : "3088860448",
+        "count" : "1"
+      }, {
+        "item" : "2706381139",
+        "count" : "1"
+      }, {
+        "item" : "3708269963",
+        "count" : "1"
+      } ],
+      "smallest" : "466328005",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630408,
+    "name" : "Average Market Yield ($/sm)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "average_market_yield_sm",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212465,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "0.2317606096033865",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.1762288968187971",
+        "count" : "1"
+      }, {
+        "item" : "0.2017582945090205",
+        "count" : "1"
+      }, {
+        "item" : "0.1889528335940805",
+        "count" : "1"
+      }, {
+        "item" : "0.1679598082084022",
+        "count" : "1"
+      }, {
+        "item" : "0.1699731906758843",
+        "count" : "1"
+      }, {
+        "item" : "0.1316474950207874",
+        "count" : "1"
+      }, {
+        "item" : "0.1872472802501347",
+        "count" : "1"
+      }, {
+        "item" : "0.1683750761685329",
+        "count" : "1"
+      }, {
+        "item" : "0.1593404209988129",
+        "count" : "1"
+      }, {
+        "item" : "0.1832833812151727",
+        "count" : "1"
+      }, {
+        "item" : "0.173423780457775",
+        "count" : "1"
+      }, {
+        "item" : "0.201933201524696",
+        "count" : "1"
+      }, {
+        "item" : "0.1679292873941026",
+        "count" : "1"
+      }, {
+        "item" : "0.1325100512683521",
+        "count" : "1"
+      }, {
+        "item" : "0.1696010173259367",
+        "count" : "1"
+      }, {
+        "item" : "0.1745518720660814",
+        "count" : "1"
+      }, {
+        "item" : "0.1806594066521968",
+        "count" : "1"
+      }, {
+        "item" : "0.168359082597923",
+        "count" : "1"
+      }, {
+        "item" : "0.1644019478844857",
+        "count" : "1"
+      }, {
+        "item" : "0.2221499211302936",
+        "count" : "1"
+      } ],
+      "smallest" : "0.1276037794788483",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630409,
+    "name" : "Average Market Miles Flown (sm)",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "average_market_miles_flown",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155212466,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "1247.987221558403",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1141.087492850313",
+        "count" : "1"
+      }, {
+        "item" : "1105.654059756348",
+        "count" : "1"
+      }, {
+        "item" : "1051.079135573457",
+        "count" : "1"
+      }, {
+        "item" : "1005.261819187551",
+        "count" : "1"
+      }, {
+        "item" : "1199.76980725689",
+        "count" : "1"
+      }, {
+        "item" : "1152.10485212814",
+        "count" : "1"
+      }, {
+        "item" : "1179.766514456238",
+        "count" : "1"
+      }, {
+        "item" : "1155.660457632996",
+        "count" : "1"
+      }, {
+        "item" : "1216.341546097313",
+        "count" : "1"
+      }, {
+        "item" : "1176.464104726849",
+        "count" : "1"
+      }, {
+        "item" : "1169.738461066016",
+        "count" : "1"
+      }, {
+        "item" : "1145.829376844791",
+        "count" : "1"
+      }, {
+        "item" : "1137.388721667319",
+        "count" : "1"
+      }, {
+        "item" : "1145.948902179131",
+        "count" : "1"
+      }, {
+        "item" : "1202.536702961665",
+        "count" : "1"
+      }, {
+        "item" : "1171.323120175341",
+        "count" : "1"
+      }, {
+        "item" : "1045.987694642678",
+        "count" : "1"
+      }, {
+        "item" : "1160.97710742882",
+        "count" : "1"
+      }, {
+        "item" : "1172.049116867827",
+        "count" : "1"
+      }, {
+        "item" : "1169.601031160465",
+        "count" : "1"
+      } ],
+      "smallest" : "991.3099762135257",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600630410,
+    "name" : "Year_Quarter",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "year_quarter",
+    "position" : 11,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 155212467,
+    "cachedContents" : {
+      "non_null" : "134",
+      "largest" : "2026-04-01T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2014-04-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2003-04-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "1998-10-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2026-04-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "1995-07-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2014-07-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2012-10-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2005-07-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2006-10-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "1999-07-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2025-04-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2011-07-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2003-07-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2000-10-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2015-10-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2013-01-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2002-04-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2013-04-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "1996-10-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2007-10-01T00:00:00.000",
+        "count" : "1"
+      } ],
+      "smallest" : "1993-01-01T00:00:00.000",
+      "count" : "134",
+      "cardinality" : "134"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Common Core 3" : {
+        "Contact Email" : "BTSAviationFacts@dot.gov",
+        "Language" : "en-US",
+        "Contact Name" : "BTS Aviation Facts and Figures Program",
+        "Program Code" : "021:053",
+        "Publisher" : "Bureau of Transportation Statistics",
+        "Bureau Code" : "021:00",
+        "Public Access Level" : "public"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "th5g-u2v6",
+    "displayName" : "BTS Aviation Facts and Figures Program",
+    "screenName" : "BTS Aviation Facts and Figures Program",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "th5g-u2v6",
+    "displayName" : "BTS Aviation Facts and Figures Program",
+    "screenName" : "BTS Aviation Facts and Figures Program",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "air carriers", "airfare", "aviation facts & figures", "aff" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

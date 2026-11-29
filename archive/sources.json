@@ -1,0 +1,165 @@
+{
+  "retrieved": "2026-11-29T01:45:25.054Z",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "bts-aff-h77j-murt-metadata.json",
+      "bytes": 22378,
+      "sha256": "c0b27e8e94c996a08508b373638fcd8737290f3e5359d04718b2bb61a0ffeb21",
+      "url": "https://data.bts.gov/api/views/h77j-murt.json"
+    },
+    {
+      "name": "bts-aff-h77j-murt.csv",
+      "bytes": 19012,
+      "sha256": "47f10f49361db05d449f69fdf86423bdd1a937700ea8665c9ed85b6aff2761d8",
+      "url": "https://data.bts.gov/resource/h77j-murt.csv?$limit=50000&$order=year,quarter"
+    },
+    {
+      "name": "bts-air-fares-story-gsyp-spgc.html",
+      "bytes": 308337,
+      "sha256": "2093c140a625bf47296f438dce63113e5a3d4013775e3359000a4d6ffb1e67d0",
+      "url": "https://data.bts.gov/stories/s/gsyp-spgc"
+    },
+    {
+      "name": "bts-itinerary-fares-2025-year-sample.html",
+      "bytes": 498360,
+      "sha256": "8bbc0e4c4ce11fc913f7dd35c4241d9c6736e4cd7c4038a87def4840633f9787",
+      "url": "https://www.transtats.bts.gov/AverageFare/",
+      "form": {
+        "dlstQuarter": "0",
+        "dlstYear": "2025"
+      }
+    },
+    {
+      "name": "bts-itinerary-fares-national.json",
+      "bytes": 108968,
+      "sha256": "448fce23a48e7f60d3582ed539d083faaafd338b905909b9703f4e16363f7808",
+      "url": "https://www.transtats.bts.gov/AverageFare/"
+    },
+    {
+      "name": "bts-itinerary-fares-landing.html",
+      "bytes": 490103,
+      "sha256": "8b07e8af8b4762b18401ac9831fdee12dbf21e1957068f12f87de8adae730148",
+      "url": "https://www.transtats.bts.gov/AverageFare/"
+    },
+    {
+      "name": "bls-api-v1-1963-1972.json",
+      "bytes": 15924,
+      "sha256": "704528e8a2914294b00eb1653ff23108d6319b2f09bb1d3be370450c8d33ca01",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+      "request": {
+        "seriesid": [
+          "CUUR0000SETG01",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1963",
+        "endyear": "1972"
+      },
+      "message": []
+    },
+    {
+      "name": "bls-api-v1-1973-1982.json",
+      "bytes": 20603,
+      "sha256": "cfcb8cbceb596398ae7fe036aa28e74e109b6891710ae5ca539170233ff6ec8a",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+      "request": {
+        "seriesid": [
+          "CUUR0000SETG01",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1973",
+        "endyear": "1982"
+      },
+      "message": []
+    },
+    {
+      "name": "bls-api-v1-1983-1992.json",
+      "bytes": 20830,
+      "sha256": "64f957882467c5c8c25309748c2d4eb8194270dc44c527fb8bb7db2f35aeae39",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+      "request": {
+        "seriesid": [
+          "CUUR0000SETG01",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1983",
+        "endyear": "1992"
+      },
+      "message": []
+    },
+    {
+      "name": "bls-api-v1-1993-2002.json",
+      "bytes": 20843,
+      "sha256": "7b2ca8d6ea88f68507aaef7a6d39c306c728d11ff0ac1fd0794e18b17a648415",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+      "request": {
+        "seriesid": [
+          "CUUR0000SETG01",
+          "CUUR0000SA0"
+        ],
+        "startyear": "1993",
+        "endyear": "2002"
+      },
+      "message": []
+    },
+    {
+      "name": "bls-api-v1-2003-2012.json",
+      "bytes": 21131,
+      "sha256": "72932460d33a4b43f8ec2655a5c7c9b95fb832a232a8217f8be8d58999ed8f20",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+      "request": {
+        "seriesid": [
+          "CUUR0000SETG01",
+          "CUUR0000SA0"
+        ],
+        "startyear": "2003",
+        "endyear": "2012"
+      },
+      "message": []
+    },
+    {
+      "name": "bls-api-v1-2013-2022.json",
+      "bytes": 21323,
+      "sha256": "5379d4ac3e3f9d812b57b2c69f1f188fe35ec290baf150c159777224b607a03c",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+      "request": {
+        "seriesid": [
+          "CUUR0000SETG01",
+          "CUUR0000SA0"
+        ],
+        "startyear": "2013",
+        "endyear": "2022"
+      },
+      "message": []
+    },
+    {
+      "name": "bls-api-v1-2023-2026.json",
+      "bytes": 8439,
+      "sha256": "6ed2a578bc409b0d0e5eb29aebc4991e0feee66fa5c3007fd5468942341e965b",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+      "request": {
+        "seriesid": [
+          "CUUR0000SETG01",
+          "CUUR0000SA0"
+        ],
+        "startyear": "2023",
+        "endyear": "2026"
+      },
+      "message": []
+    },
+    {
+      "name": "bls-series-CUUR0000SETG01.html",
+      "bytes": 65303,
+      "sha256": "3285013ca98bd69a4e9db7f7f1854f9d44583f58373b9eec587053136bf431d1",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SETG01",
+      "retrieved": "2026-11-29T02:06:28.651Z"
+    },
+    {
+      "name": "bls-series-CUUR0000SA0.html",
+      "bytes": 67481,
+      "sha256": "d7160abf5d4bc1f697a62806fbda1c7fcafe0da08bf8f48bef6ef595f703693c",
+      "url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+      "retrieved": "2026-11-29T02:06:28.845Z"
+    }
+  ]
+}
