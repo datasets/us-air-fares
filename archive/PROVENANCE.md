@@ -9,7 +9,7 @@ Files retrieved on 2026-11-29 (UTC) by `scripts/fetch.mjs`, every request sendin
 | `bts-itinerary-fares-landing.html` | https://www.transtats.bts.gov/AverageFare/ (GET; shows Q2 2026, with definitions) | `8b07e8af8b4762b18401ac9831fdee12dbf21e1957068f12f87de8adae730148` |
 | `bts-aff-h77j-murt.csv` | https://data.bts.gov/resource/h77j-murt.csv?$limit=50000&$order=year,quarter | `47f10f49361db05d449f69fdf86423bdd1a937700ea8665c9ed85b6aff2761d8` |
 | `bts-aff-h77j-murt-metadata.json` | https://data.bts.gov/api/views/h77j-murt.json | `c0b27e8e94c996a08508b373638fcd8737290f3e5359d04718b2bb61a0ffeb21` |
-| `bts-air-fares-story-gsyp-spgc.html` | https://data.bts.gov/stories/s/gsyp-spgc | `2093c140a625bf47296f438dce63113e5a3d4013775e3359000a4d6ffb1e67d0` |
+| `bts-air-fares-story-gsyp-spgc.html` | https://data.bts.gov/stories/s/gsyp-spgc | `2093c140a625bf47296f438dce63113e5a3d4013775e3359000a4d6ffb1e67d0` (of the page as fetched; the archived copy has the page's embedded Mapbox map token replaced with `[mapbox-token-redacted]`) |
 | `bls-api-v1-1963-1972.json` | POST https://api.bls.gov/publicAPI/v1/timeseries/data/ `{"seriesid": ["CUUR0000SETG01", "CUUR0000SA0"], "startyear": "1963", "endyear": "1972"}` | `704528e8a2914294b00eb1653ff23108d6319b2f09bb1d3be370450c8d33ca01` |
 | `bls-api-v1-1973-1982.json` | same, 1973-1982 | `cfcb8cbceb596398ae7fe036aa28e74e109b6891710ae5ca539170233ff6ec8a` |
 | `bls-api-v1-1983-1992.json` | same, 1983-1992 | `64f957882467c5c8c25309748c2d4eb8194270dc44c527fb8bb7db2f35aeae39` |
