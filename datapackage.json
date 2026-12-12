@@ -1,7 +1,7 @@
 {
   "name": "us-air-fares",
-  "title": "US domestic air fares: BTS average itinerary and market fares (1993-2026) and the CPI airline fares index (1963-2026)",
-  "description": "US domestic ticket fares and a broader consumer airfare index, from three US federal series kept apart because they measure different things: (1) the Bureau of Transportation Statistics (BTS) average domestic itinerary fare (the whole ticket, round trip or one way), national average by quarter from 1993 Q1 to 2026 Q2 and by full year 1993-2025, in current dollars and in BTS's inflation-adjusted dollars; (2) the BTS average domestic market fare (per one-way origin-destination market) by quarter, with passengers, revenue, passenger-miles and yield (revenue per passenger-mile); (3) the Bureau of Labor Statistics (BLS) CPI-U airline fares index and all-items index, monthly to October 2026. Frozen snapshot of 29 November 2026.",
+  "title": "US Domestic Air Fares",
+  "description": "After inflation, the average US domestic air ticket cost about $400 in 2025, down from about $730 in 1993: almost half as much. Average domestic fares by quarter since 1993, with passengers and revenue, and the consumer price index for airline fares since 1963, from the US Bureau of Transportation Statistics and Bureau of Labor Statistics.",
   "version": "2026.11.29",
   "status": "structured",
   "keywords": [
@@ -210,6 +210,108 @@
         ],
         "primaryKey": [
           "date"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "itinerary-fare-real",
+      "title": "After inflation, the average US air ticket costs almost half what it did in 1993",
+      "description": "Average US domestic ticket price each year, in 2026 dollars (black) and in the dollars of the day (grey).",
+      "resourceName": "itinerary-fares",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            800
+          ],
+          "label": "Average ticket price (US dollars)",
+          "tickFormat": "$,.0f"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "average_fare_usd",
+            "stroke": "#8b929d",
+            "sort": "year",
+            "filter": [
+              {
+                "field": "period",
+                "eq": "annual"
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "average_fare_constant_usd",
+            "stroke": "#111827",
+            "sort": "year",
+            "filter": [
+              {
+                "field": "period",
+                "eq": "annual"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1993,
+                "v": 729.45,
+                "label": "In 2026 dollars: $729"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -10,
+            "dx": 4,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 398.06,
+                "label": "$398"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -12,
+            "dx": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1993,
+                "v": 318.62,
+                "label": "In dollars of the day: $319"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": 18,
+            "dx": 4,
+            "textAnchor": "start"
+          }
         ]
       }
     }
