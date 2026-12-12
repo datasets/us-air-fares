@@ -308,7 +308,7 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": 18,
+            "dy": 30,
             "dx": 4,
             "textAnchor": "start"
           }
