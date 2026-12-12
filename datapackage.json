@@ -1,7 +1,7 @@
 {
   "name": "us-air-fares",
   "title": "US Domestic Air Fares",
-  "description": "After inflation, the average US domestic air ticket cost about $400 in 2025, down from about $730 in 1993: almost half as much. Average domestic fares by quarter since 1993, with passengers and revenue, and the consumer price index for airline fares since 1963, from the US Bureau of Transportation Statistics and Bureau of Labor Statistics.",
+  "description": "After inflation, the average US domestic air ticket cost about $400 in 2025, down from about $730 in 1993: just over half as much. Average domestic fares by quarter since 1993, with passengers and revenue, and the consumer price index for airline fares since 1963, from the US Bureau of Transportation Statistics and Bureau of Labor Statistics.",
   "version": "2026.11.29",
   "status": "structured",
   "keywords": [
@@ -217,7 +217,7 @@
   "views": [
     {
       "name": "itinerary-fare-real",
-      "title": "After inflation, the average US air ticket costs almost half what it did in 1993",
+      "title": "After inflation, the average US air ticket costs about half what it did in 1993",
       "description": "Average US domestic ticket price each year, in 2026 dollars (black) and in the dollars of the day (grey).",
       "resourceName": "itinerary-fares",
       "specType": "plot",
